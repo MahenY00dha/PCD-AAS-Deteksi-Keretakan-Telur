@@ -1,0 +1,44 @@
+{
+  "konfigurasi": "K2",
+  "fitur": "tepi+glcm",
+  "jumlah_citra": 85,
+  "cv_data_latih": {
+    "f1": 0.8368055555555557,
+    "f1_std": 0.013310081213578275,
+    "akurasi": 0.8431372549019608,
+    "precision": 0.8729166666666667,
+    "recall": 0.8039215686274509
+  },
+  "baseline_ambang_tunggal_cv": {
+    "akurasi": 0.7058823529411765,
+    "precision": 0.7383141762452108,
+    "recall": 0.6372549019607844,
+    "f1": 0.6840277777777778
+  },
+  "holdout": {
+    "akurasi": 0.6470588235294118,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "TP": 6,
+    "FP": 3,
+    "FN": 3,
+    "TN": 5,
+    "jumlah": 17,
+    "salah": [
+      "dataset\\normal\\telur normal 16.jpg",
+      "dataset\\normal\\telur normal 26.jpg",
+      "dataset\\normal\\telur normal 35.jpg",
+      "dataset\\retak\\telur retak 10.jpg",
+      "dataset\\retak\\telur retak 17.jpg",
+      "dataset\\retak\\telur retak 25.jpg"
+    ]
+  },
+  "svm": {
+    "svm_kernel": "linear",
+    "svm_C": 10.0
+  },
+  "waktu_ekstraksi_detik": 0.15940880000016477,
+  "dilatih_dengan_semua_data": true,
+  "beta": 1.0
+}
